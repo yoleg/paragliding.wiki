@@ -1,4 +1,6 @@
-This is a public list of paraglider ground handling ideas. Feel free to add your own! (You'll need a GitHub account to edit.)
+This is a public list of paraglider ground handling ideas categorized by _conditions_ and _skill level_. 
+
+Feel free to add your own! (You'll need a GitHub account to edit.)
 
 # Light Wind Techniques
 
