@@ -1,31 +1,56 @@
 This is a public list of paraglider ground handling ideas. Feel free to edit and add your own!
 
-# Light Wind Techniques
+## Light Wind Techniques
 
-Ideas for 2-6 mph wind, when you'd have trouble keeping the wing up for long:
+Ideas for 2-6 mph (3-10 kph) wind, when you'd have trouble keeping the wing up for long:
 
-* Forward inflations (of course)
+Beginners:
+* Forward inflations
+* run forward around markers (obstacle course)
+* run run run, combined with stronger wind techniques (e.g. from groundhandlingchallenge.com )
+* keep it up as long as possible while moving downwind
+
+Intermediate:
 * Hybrid inflations (AKA running reverse launch)
 * Wing upside down (AKA backfly, careful not to smack leading edge)
 * No brakes and using front risers/ zones of minimal and maximum traction (Control Técnico videos 1-3)
-* run forward around markers (obstacle course)
-* keep it up as long as possible while moving downwind
-* run run run, combined with stronger wind techniques (e.g. from groundhandlingchallenge.com )
 
-Not verified by me yet:
+To investigate (needs more info/ unverified):
 * no-run reverse launch (wingmaster.top techniques)
 * Using rear risers to steer instead of brakes
 * Downwind forward inflations (1-3mph behind you)
 
 Applies to all of the above:
 * Explore using your hips, body position, and walking/ running to help keep the wing up as long as possible
-* For extra challenge, kite in turbulence, around obstacles, with twigs in lines, while eating an ice cream cone, or with eyes closed
 
-# Moderate Wind Ideas
+# Moderate Wind Techniques
+
+Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 
 * Everything in groundhandlingchallenge.com
 
-# Strong Wind Ideas
+# Strong Wind Techniques
+
+Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes difficult:
+
+* inflating with A's and rear risers
+* controlling the wing in reverse position using the rear risers to turn and brake the wing (if you get lifted, let the wing fly, then flare with the risers as you are coming down)
+* rock launch (using a rock to hold wing for cobra launch - see BGD video)
+* also a good time to practice the Very Strong Wind Techniques (below)
+
+# Very Strong Wind Techniques
+
+Ideas for wind over 16 mph (26 kph), or when it's difficult to bring the wing up without getting dragged:
 
 * Pinning the wing into a nice wall with As and rear risers
-* "Killing" the wing by taking wraps or using the rear risers
+* "Killing" the wing by taking wraps
+* "Killing" the wing by using the rear risers
+
+# Adding challenge
+
+* kite in turbulence
+* kite around obstacles
+* kite with twigs in lines
+* kite while eating an ice cream cone
+* kite with eyes closed
+* kite on your back and on your belly, and move between them
