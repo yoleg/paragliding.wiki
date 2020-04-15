@@ -50,7 +50,9 @@ Intermediate:
 
 Ideas for wind over 16 mph (26 kph), or when it's difficult to bring the wing up without getting dragged:
 
-Beginners:
+Beginners: avoid these conditions!
+
+Intermediate:
 * Pinning the wing into a nice wall with As and rear risers
 * "Killing" the wing by taking wraps
 * "Killing" the wing by using the rear risers
