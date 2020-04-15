@@ -27,7 +27,7 @@ Applies to all of the above:
 
 Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 
-* Everything in groundhandlingchallenge.com
+* Everything in [groundhandlingchallenge.com](http://groundhandlingchallenge.com)
 
 # Strong Wind Techniques
 
