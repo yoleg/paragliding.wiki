@@ -1,6 +1,6 @@
 This is a public list of paraglider ground handling ideas. Feel free to add your own! (You'll need a GitHub account to edit.)
 
-## Light Wind Techniques
+# Light Wind Techniques
 
 Ideas for 2-6 mph (3-10 kph) wind, when you'd have trouble keeping the wing up for long:
 
