@@ -31,7 +31,7 @@ Various levels:
 * Everything in [groundhandlingchallenge.com](http://groundhandlingchallenge.com)
 
 Intermediate:
-* see if you can do any light wind techniques in moderate wind
+* see if you can do any light or strong wind techniques in moderate wind
 
 # Strong Wind Techniques
 
