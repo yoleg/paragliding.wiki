@@ -60,6 +60,10 @@ Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes diffi
 * "Killing" the wing by using the rear risers
 
 ### Intermediate:
+* Making upwind progress in these positions:
+    - forward torpedo (with weight on the carabiner strap, hands as far up and back as possible)
+    - forward "squat" (vertical with knees bent as if you are kneeling, weight on crotch straps, hands up)
+    - reverse (with weight on butt)
 * See if you can do any light or moderate wind techniques in stronger wind
 * Controlling the wing in reverse position using the rear risers to turn and brake the wing (if you get lifted, let the wing fly, then flare with the risers as you are coming down)
 * Rock launch (using a rock to hold wing for cobra launch - see BGD video)
