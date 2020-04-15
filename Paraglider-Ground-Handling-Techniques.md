@@ -13,14 +13,14 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Keep it up as long as possible while moving downwind
 
 ### Intermediate:
+* Using rear risers to steer instead of brakes (:question: is this better in light wind than brakes? )
 * Hybrid inflations (AKA running reverse launch)
 * Wing upside down (AKA backfly, careful not to smack leading edge)
 * No brakes and using front risers/ zones of minimal and maximum traction (Control Técnico videos 1-3)
 
-### To investigate (needs more info/ unverified):
-* no-run reverse launch (wingmaster.top techniques)
-* Using rear risers to steer instead of brakes
-* Downwind forward inflations (1-3mph behind you)
+### Advanced
+* no-run reverse launch - [wingmaster.top](wingmaster.top) techniques (:warning: paid, French , English translation coming)
+* Downwind forward inflations (1-3mph behind you) (:warning: no evidence yet of anyone doing this successfully on flat ground)
 
 ### Applies to all of the above:
 * Explore using your hips, body position, and walking/ running to help keep the wing up as long as possible
