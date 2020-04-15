@@ -33,15 +33,20 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 
 Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes difficult:
 
+Beginners:
 * inflating with A's and rear risers
-* controlling the wing in reverse position using the rear risers to turn and brake the wing (if you get lifted, let the wing fly, then flare with the risers as you are coming down)
 * rock launch (using a rock to hold wing for cobra launch - see BGD video)
 * also a good time to practice the Very Strong Wind Techniques (below)
+
+Intermediate:
+* Everything in [groundhandlingchallenge.com](http://groundhandlingchallenge.com)
+* controlling the wing in reverse position using the rear risers to turn and brake the wing (if you get lifted, let the wing fly, then flare with the risers as you are coming down)
 
 # Very Strong Wind Techniques
 
 Ideas for wind over 16 mph (26 kph), or when it's difficult to bring the wing up without getting dragged:
 
+Beginners:
 * Pinning the wing into a nice wall with As and rear risers
 * "Killing" the wing by taking wraps
 * "Killing" the wing by using the rear risers
