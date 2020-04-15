@@ -44,12 +44,12 @@ Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes diffi
 
 Beginners:
 * inflating with A's and rear risers
-* rock launch (using a rock to hold wing for cobra launch - see BGD video)
-* also a good time to practice the Very Strong Wind Techniques (below)
 
 Intermediate:
 * see if you can do any light or moderate wind techniques in stronger wind
 * controlling the wing in reverse position using the rear risers to turn and brake the wing (if you get lifted, let the wing fly, then flare with the risers as you are coming down)
+* rock launch (using a rock to hold wing for cobra launch - see BGD video)
+* also a good time to practice the Very Strong Wind Techniques (below)
 
 # Very Strong Wind Techniques
 
