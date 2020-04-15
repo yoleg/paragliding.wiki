@@ -27,6 +27,7 @@ Applies to all of the above:
 
 Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 
+Various levels:
 * Everything in [groundhandlingchallenge.com](http://groundhandlingchallenge.com)
 
 # Strong Wind Techniques
@@ -39,7 +40,7 @@ Beginners:
 * also a good time to practice the Very Strong Wind Techniques (below)
 
 Intermediate:
-* Everything in [groundhandlingchallenge.com](http://groundhandlingchallenge.com)
+* see if you can do any light or moderate wind techniques in stronger wind
 * controlling the wing in reverse position using the rear risers to turn and brake the wing (if you get lifted, let the wing fly, then flare with the risers as you are coming down)
 
 # Very Strong Wind Techniques
