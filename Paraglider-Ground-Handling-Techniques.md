@@ -7,7 +7,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 Beginners:
 * Forward inflations
 * run forward around markers (obstacle course)
-* run run run, combined with stronger wind techniques (e.g. from groundhandlingchallenge.com )
+* run run run, combined with stronger wind techniques (e.g. from [groundhandlingchallenge.com](http://groundhandlingchallenge.com) )
 * keep it up as long as possible while moving downwind
 
 Intermediate:
