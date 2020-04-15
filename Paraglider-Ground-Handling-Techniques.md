@@ -32,6 +32,14 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 ### Various levels:
 * Everything in [groundhandlingchallenge.com](http://groundhandlingchallenge.com)
 
+### Beginners:
+* Forward inflation (light wind or no wind) and running as if to launch
+* Reverse inflation and turning around as if to launch
+* Maintaining ("balancing") the wing directly overhead for as long as possible, in both forward and reverse position
+* Turning between forward and reverse position without dropping the wing
+* Staying in a marked area without dropping the wing
+* Moving on a marked course without dropping the wing
+
 ### Intermediate:
 * see if you can do any light or strong wind techniques in moderate wind
 * moving up and down slopes and around obstacles without dropping the wing
