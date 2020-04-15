@@ -55,6 +55,9 @@ Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes diffi
 
 ### Beginners:
 * Inflating with A's and rear risers
+* Pinning the wing into a nice wall with As and rear risers
+* "Killing" the wing by taking wraps
+* "Killing" the wing by using the rear risers
 
 ### Intermediate:
 * See if you can do any light or moderate wind techniques in stronger wind
