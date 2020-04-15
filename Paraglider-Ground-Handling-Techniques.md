@@ -32,10 +32,10 @@ Various levels:
 
 Intermediate:
 * see if you can do any light or strong wind techniques in moderate wind
-* ground heli
 * moving up and down slopes and around obstacles without dropping the wing
 
 Advanced:
+* ground heli/ 360 spin
 * kite up steep slopes or walls
 
 # Strong Wind Techniques
