@@ -30,6 +30,9 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 Various levels:
 * Everything in [groundhandlingchallenge.com](http://groundhandlingchallenge.com)
 
+Intermediate:
+* see if you can do any light wind techniques in moderate wind
+
 # Strong Wind Techniques
 
 Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes difficult:
