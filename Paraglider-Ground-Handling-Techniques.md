@@ -2,7 +2,7 @@ This is a public list of paraglider ground handling ideas categorized by _condit
 
 Feel free to add your own! (You'll need a GitHub account to edit.)
 
-# Light Wind Techniques
+# Very Light Wind Techniques
 
 Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing up for long without running:
 
@@ -25,7 +25,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 ### Applies to all of the above:
 * Explore using your hips, body position, and walking/ running to help keep the wing up as long as possible
 
-# Moderate Wind Techniques
+# Light to Moderate Wind Techniques
 
 Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 
