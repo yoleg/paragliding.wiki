@@ -44,10 +44,12 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Moving and keeping the wing in various positions of the "wind window", such as low in front or off to one side
 * See if you can do any light or strong wind techniques in moderate wind
 * Moving up and down slopes and around obstacles without dropping the wing
+* kiting (and even launching) with both brakes in one hand
 
 ### Advanced:
 * Ground heli/ 360 spin
 * Kite up steep slopes or walls
+* Position the wing as in a cobra and "fold it up" right onto your stuff sack
 
 # Strong Wind Techniques
 
