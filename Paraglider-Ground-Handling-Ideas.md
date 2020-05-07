@@ -90,6 +90,10 @@ Ideas for wind over 16 mph (26 kph), or when it's difficult to bring the wing up
 * "Killing" the wing by taking wraps
 * "Killing" the wing by using the rear risers
 
+### Advanced
+
+* "Killing" the wing with one A and one rear riser
+
 # Adding challenge
 
 * Kite in turbulence
