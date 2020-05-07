@@ -76,7 +76,7 @@ Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes diffi
 * Rock launch (using a rock to hold wing for cobra launch - see BGD video)
 * Big ears launch (pull brakes in to get tailing edge fully extended, then keep the baby As pulled in as you pull up)
 * Cobra launch
-* Inflating with the wing starting in a bunch (to reduce forces as it comes up)
+* Rosette launch (inflating a mostly bunched up wing, to reduce the area as it goes through the power zone)
 * Also a good time to practice the Very Strong Wind Techniques (below)
 
 # Very Strong Wind Techniques
