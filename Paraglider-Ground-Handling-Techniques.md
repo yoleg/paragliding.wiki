@@ -1,6 +1,6 @@
 This is a public list of paraglider ground handling ideas categorized by _conditions_ and _skill level_. 
 
-The main focus is on *very light* and *very strong* wind techniques, which don't seem to be covered by any other lists yet.
+The main focus is on **very light** and **very strong** wind techniques, which don't seem to be covered by any other lists yet.
 
 It was written by a beginner, so please correct any mistakes.
 
