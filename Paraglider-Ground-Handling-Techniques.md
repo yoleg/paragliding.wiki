@@ -1,6 +1,10 @@
 This is a public list of paraglider ground handling ideas categorized by _conditions_ and _skill level_. 
 
-Feel free to add your own! (You'll need a GitHub account to edit.)
+The main focus is on *very light* and *very strong* wind techniques, which don't seem to be covered by any other lists yet.
+
+It was written by a beginner, so please correct any mistakes.
+
+Feel free to edit this yourself! Just log in with any GitHub account and click the Edit button (no special permissions needed). 
 
 # Very Light Wind Techniques
 
@@ -57,7 +61,7 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes difficult:
 
 ### Beginners:
-* Inflating with A's and rear risers
+* Inflating with A's and rear risers (Mitsos)
 * Pinning the wing into a nice wall with As and rear risers
 * "Killing" the wing by taking wraps
 * "Killing" the wing by using the rear risers
@@ -70,6 +74,9 @@ Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes diffi
 * See if you can do any light or moderate wind techniques in stronger wind
 * Controlling the wing in reverse position using the rear risers to turn and brake the wing (if you get lifted, let the wing fly, then flare with the risers as you are coming down)
 * Rock launch (using a rock to hold wing for cobra launch - see BGD video)
+* Big ears launch (pull brakes in to get tailing edge fully extended, then keep the baby As pulled in as you pull up)
+* Cobra launch
+* Inflating with the wing starting in a bunch (to reduce forces as it comes up)
 * Also a good time to practice the Very Strong Wind Techniques (below)
 
 # Very Strong Wind Techniques
