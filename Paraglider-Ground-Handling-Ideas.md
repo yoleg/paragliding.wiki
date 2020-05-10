@@ -38,7 +38,7 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Everything in [groundhandlingchallenge.com](http://groundhandlingchallenge.com)
 
 ### Beginners:
-* Forward inflation (light wind or no wind) and running as if to launch
+* Building a wall on a soft surface such as grass and moving it left, right, forward, and backward on purpose without lifting the wing completely off the ground
 * Reverse inflation and turning around as if to launch
 * Maintaining ("balancing") the wing directly overhead for as long as possible, in both forward and reverse position
 * Turning between forward and reverse position without dropping the wing
