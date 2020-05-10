@@ -50,6 +50,7 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * See if you can do any light or strong wind techniques in moderate wind
 * Moving up and down slopes and around obstacles without dropping the wing
 * Kiting and even launching with both brakes in one hand
+* 3 axis inflation
 
 ### Advanced:
 * Ground heli/ 360 spin
