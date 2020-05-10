@@ -20,7 +20,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Using rear risers to steer instead of brakes (:question: is this better in light wind than brakes? )
 * Hybrid inflations (AKA running reverse launch)
 * Wing upside down (AKA backfly, careful not to smack leading edge)
-* No brakes and using front risers/ zones of minimal and maximum traction (Control Técnico videos 1-3)
+* No brakes and using front risers/ zones of minimal and maximum traction ([Control Técnico videos 1-3](https://youtu.be/xDu7a-3zGxc))
 
 ### Advanced
 * no-run reverse launch - using A lines 10cm above end of risers and/ or carefully modulating pressure 
