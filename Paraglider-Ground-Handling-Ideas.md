@@ -18,7 +18,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Flip half the wing over and back again (wait for a gust if needed)
 
 ### Intermediate:
-* No brakes and using front risers/ zones of minimal and maximum traction ([Control Técnico videos 1-3](https://youtu.be/xDu7a-3zGxc))
+* No brakes and using front risers/ zones of minimal and maximum traction ([Control Técnico videos 1-3](https://youtu.be/xDu7a-3zGxc)) :+1: highly recommended
 * Using rear risers to steer instead of brakes (:question: is this better in light wind than brakes? )
 * Hybrid inflations (AKA running reverse launch)
 * Flip the entire wing over and back again (wait for a gust if needed)
