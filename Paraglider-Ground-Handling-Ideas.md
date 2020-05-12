@@ -56,6 +56,7 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 
 ### Advanced:
 * Ground heli/ 360 spin
+* Kite with your feet
 * Kite up steep slopes or walls
 * Position the wing as in a cobra and "fold it up" right onto your stuff sack
 
@@ -65,9 +66,7 @@ Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes diffi
 
 ### Beginners:
 * Inflating with A's and rear risers (Mitsos)
-* Pinning the wing into a nice wall with As and rear risers
-* "Killing" the wing by taking wraps
-* "Killing" the wing by using the rear risers
+* Practice the Intermediate Very Strong Wind Techniques (below)
 
 ### Intermediate:
 * Making upwind progress in these positions:
@@ -80,6 +79,7 @@ Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes diffi
 * Big ears launch (pull brakes in to get tailing edge fully extended, then keep the baby As pulled in as you pull up)
 * Cobra launch
 * Rosette launch (inflating a mostly bunched up wing, to reduce the area as it goes through the power zone)
+* Single riser launch (from various angles)
 * Also a good time to practice the Very Strong Wind Techniques (below)
 
 # Very Strong Wind Techniques
