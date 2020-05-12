@@ -94,9 +94,11 @@ Ideas for wind over 16 mph (26 kph), or when it's difficult to bring the wing up
 * Pinning the wing into a nice wall with As and rear risers
 * "Killing" the wing by taking wraps
 * "Killing" the wing by using the rear risers
+* Transitioning between wraps, rear risers, and risers plus brake lines while maintaining a neat pin (see [flybubble video at 7:30](https://youtu.be/v4dZn9melQQ))
 
 ### Advanced
 
+* Bringing up the wing without getting dragged
 * "Killing" the wing with one A and one rear riser
 
 # Adding challenge
