@@ -81,7 +81,7 @@ Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes diffi
 * Rosette launch (inflating a mostly bunched up wing, to reduce the area as it goes through the power zone)
 * Single riser launch (from various angles)
 * assisted strong wind launches
-* Freeing yourself from the harness (see [flying islands video](https://youtu.be/enhAX6-pIf4)
+* Freeing yourself from the harness (see [flying islands video](https://youtu.be/enhAX6-pIf4))
 * Also a good time to practice the Very Strong Wind Techniques (below)
 
 # Very Strong Wind Techniques
