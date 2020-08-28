@@ -2,8 +2,6 @@ This is a public list of paraglider ground handling suggestions categorized by _
 
 The main focus is on **very light wind**, **strong wind**, and **unusual** techniques, which don't seem to be covered well by any other lists.
 
-It was written by a beginner, so please correct any mistakes.
-
 Feel free to edit this yourself! Just log in with any GitHub account and click the Edit button (no special permissions needed). 
 
 # Very Light Wind Techniques
@@ -27,7 +25,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 
 ### Advanced
 * no-run reverse launch - using A lines 10cm above end of risers and/ or carefully modulating pressure 
-in each riser - [wingmaster.top](wingmaster.top) techniques (:warning: paid, French , English translation coming)
+in each riser - [wingmaster.top](wingmaster.top) techniques (:warning: paid)
 * Downwind forward inflations (1-3mph behind you) (:warning: no evidence yet of anyone doing this successfully on flat ground)
 
 ### Applies to all of the above:
