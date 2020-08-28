@@ -54,9 +54,10 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Moving up and down slopes and around obstacles without dropping the wing
 * Kiting and even inflating with both brakes in one hand
 * Three axis inflation (from Kelly Farina's Mastering Paragliding) 
+* Backfly (wing upside down) and experiment with various combinations of brakes, moving side to side, and twisting hips to see their effects
 
 ### Advanced:
-* Ground heli/ 360 spin
+* Ground heli/ 360 spin 
 * Kite with your feet
 * Kite up steep slopes or walls
 * Position the wing as in a cobra and "fold it up" right onto your stuff sack
