@@ -11,7 +11,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 ### Beginners:
 * Forward inflations
 * Run forward around markers (obstacle course)
-* Run run run, combined with stronger wind techniques (e.g. from [groundhandlingchallenge.com](http://groundhandlingchallenge.com) )
+* Run run run, combined with stronger wind techniques (e.g. from [ghc](https://andrebandarra.com/ghc) )
 * Keep it up as long as possible while moving downwind
 * Flip half the wing over and back again (wait for a gust if needed)
 
@@ -36,7 +36,7 @@ in each riser - [Wingmaster](http://wingmaster.io) - episode 5 "Nil wind takeoff
 Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 
 ### Various levels:
-* Everything in [groundhandlingchallenge.com](http://groundhandlingchallenge.com)
+* Everything in [ghc](https://andrebandarra.com/ghc)
 
 ### Beginners:
 * Building a wall on a soft surface such as grass and moving it left, right, forward, and backward on purpose without lifting the wing completely off the ground
