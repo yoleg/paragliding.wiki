@@ -1,21 +1,24 @@
-This is a public list of paraglider ground handling suggestions categorized by _conditions_ and _skill level_. 
+This is a public list of paraglider ground handling suggestions categorized by _conditions_ and _skill level_.
 
 The main focus is on **very light wind**, **strong wind**, and **unusual** techniques, which don't seem to be covered well by any other lists.
 
-Feel free to edit this yourself! Just log in with any GitHub account and click the Edit button (no special permissions needed). 
+Feel free to edit this yourself! Just log in with any GitHub account and click the Edit button (no special permissions needed).
 
-# Very Light Wind Techniques
+
+Very Light Wind Techniques
+==========================
 
 Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing up for long without running:
 
 ### Beginners:
 * Forward inflations
 * Run forward around markers (obstacle course)
-* Run run run, combined with stronger wind techniques (e.g. from [ghc](https://andrebandarra.com/ghc) )
+* Run run run, combined with moderate wind techniques
 * Keep it up as long as possible while moving downwind
 * Flip half the wing over and back again (wait for a gust if needed)
 
 ### Intermediate:
+* Crow hops! Try to get airborne without a slope.
 * Forward inflations with a quick glance _straight up_ (not sideways) to check your wing ([📺 Example Video](https://youtu.be/i43-71Ya7nQ), Ref: Art of Paragliding pg. 73)
 * No brakes and using front risers/ zones of minimal and maximum traction ([📺 Control Técnico videos 1-3](https://youtu.be/xDu7a-3zGxc)) - :+1: really helps to maximize learning and fun in light winds
 * As in one hand and brake lines in the other
@@ -25,19 +28,22 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Wing upside down (AKA backfly, careful not to smack leading edge)
 
 ### Advanced
-* no-run reverse launch - using A lines 10cm above end of risers and/ or carefully modulating pressure 
-in each riser - [Wingmaster](http://wingmaster.io) - episode 5 "Nil wind takeoff" (paid content)
+* forward inflations with twigs, upper cascade tension knots, cravats, and line-overs (learning to feel them and recognize them from a quick glance up)
+* no-run reverse launch - using A lines 10cm above end of risers and/ or carefully modulating pressure
+in each riser - [📺 Wingmaster](http://wingmaster.io) - episode 5 "Nil wind takeoff" (paid content)
 * Downwind forward inflations (1-3mph behind you) (:warning: no evidence yet of anyone doing this successfully on flat ground)
 
 ### Applies to all of the above:
 * Explore using your hips, body position, and walking/ running to help keep the wing up as long as possible
 
-# Light to Moderate Wind Techniques
+
+Light to Moderate Wind Techniques
+=================================
 
 Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 
 ### Various levels:
-* Everything in [ghc](https://andrebandarra.com/ghc)
+* Everything in [🔗 Ground Handling Challenge](https://andrebandarra.com/ghc)(https://andrebandarra.com/ghc)
 
 ### Beginners:
 * Building a wall on a soft surface such as grass and moving it left, right, forward, and backward on purpose without lifting the wing completely off the ground
@@ -52,42 +58,61 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * See if you can do any light or strong wind techniques in moderate wind
 * Moving up and down slopes and around obstacles without dropping the wing
 * Kiting and even inflating with both brakes in one hand
-* Three axis inflation (from Kelly Farina's Mastering Paragliding) 
+* Three axis inflation (from Kelly Farina's Mastering Paragliding)
+* Experiment with quick pumps/ jabs to add energy or speed things up (e.g. when using brakes in general, when using A's for regular and cobra launches)
 * Backfly (wing upside down) and experiment with various combinations of brakes, moving side to side, and twisting hips to see their effects
-
-### Advanced:
-* Ground heli/ 360 spin 
-* Kite with your feet
-* Kite up steep slopes or walls
+* "Kiting SIV" - do things to your wing and recover.
+  - Example: right collapse recovery in forward position: weight shift to left, light brake on left, maybe walk right (reproduce pendulum), pump right
 * Position the wing as in a cobra and "fold it up" right onto your stuff sack
 
-# Strong Wind Techniques
+### Advanced:
+* Ground heli/ 360 spin
+* Higher crow hops (bury the brakes?)
+* Kite with your feet
+* Kite up steep slopes, walls, or soft objects (⚠️ dangerous, use soft objects/ laminar wind)
 
-Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes difficult:
+Strong Wind Techniques
+=================================
+
+Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes more challenging:
+
+⚠️ Progress slowly into these conditions, with lots of safety margins. Leave way more room downwind than you think you need, and if you start running out, bundle up and move back upwind.
 
 ### Beginners:
-* Inflating with A's and rear risers (Mitsos)
-* Practice the Intermediate Very Strong Wind Techniques (below)
+* Inflating with A's and rear risers (AKA "As and rears", "Mitsos")
+* Practice the Intermediate Very Strong Wind Techniques (below) but in gentler wind
 
 ### Intermediate:
 * Making upwind progress in these positions:
     - forward torpedo (with weight on the carabiner strap, hands as far up and back as possible)
     - forward "squat" (vertical with knees bent as if you are kneeling, weight on crotch straps, hands up)
     - reverse (with weight on butt)
+    - pushing your biceps against the risers (applying them asymmetrically for directional control)
+    - combining torpedo with bicep-pushing
 * See if you can do any light or moderate wind techniques in stronger wind
+* Assisted strong wind launches - [📺 Wingmaster](http://wingmaster.io) - Episode 11 Windy Conditions 28:00 (several methods)
 * Controlling the wing in reverse position using the rear risers to turn and brake the wing (if you get lifted, let the wing fly, then flare with the risers as you are coming down)
 * Rock launch (using a rock to hold wing for cobra launch - see BGD video)
 * Big ears launch (pull brakes in to get tailing edge fully extended, then keep the baby As pulled in as you pull up)
 * Cobra launch
 * Rosette launch (inflating a mostly bunched up wing, to reduce the area as it goes through the power zone)
 * Single riser launch (from various angles)
-* assisted strong wind launches
+* Also a good time to practice the Very Strong Wind Techniques (below) in gentler wind
+
+
+### Advanced
 * Freeing yourself from the harness (see [📺 flying islands video](https://youtu.be/enhAX6-pIf4))
-* Also a good time to practice the Very Strong Wind Techniques (below)
+* Sled on grass in higher wind, even with grippy shoes, by sitting in the harness to take weight off feet
+* Making upwind progress in these positions:
+    - reverse pulling down on the A's near where the speed system would
+    - forward pulling down on the A's near where the speed system would
 
-# Very Strong Wind Techniques
+Very Strong Wind Techniques
+===========================
 
-Ideas for wind over 16 mph (26 kph), or when it's difficult to bring the wing up without getting dragged:
+Ideas for wind over 14mph (22kph), or whenever it's difficult to bring the wing up without getting dragged:
+
+⚠️ Progress slowly into these conditions, with lots of safety margins. Leave way more room downwind than you think you need, and if you start running out, bundle up and move back upwind.
 
 ### Beginners: _avoid these conditions!_
 
@@ -99,10 +124,11 @@ Ideas for wind over 16 mph (26 kph), or when it's difficult to bring the wing up
 
 ### Advanced
 
-* Bringing up the wing without getting dragged
+* Bringing up the wing without getting dragged (consider using a quick-release system for safety)
 * "Killing" the wing with one A and one rear riser
 
-# Adding challenge
+Adding challenge
+================
 
 * Kite in turbulence
 * Kite around obstacles
