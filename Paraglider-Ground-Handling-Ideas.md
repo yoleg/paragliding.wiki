@@ -43,7 +43,7 @@ Light to Moderate Wind Techniques
 Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 
 ### Various levels:
-* Everything in [Ground Handling Challenge](https://andrebandarra.com/ghc)(https://andrebandarra.com/ghc)
+* Everything in [🔗 Ground Handling Challenge](https://andrebandarra.com/ghc)
 
 ### Beginners:
 * Building a wall on a soft surface such as grass and moving it left, right, forward, and backward on purpose without lifting the wing completely off the ground
