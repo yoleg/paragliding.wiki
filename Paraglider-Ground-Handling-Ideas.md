@@ -16,7 +16,8 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Flip half the wing over and back again (wait for a gust if needed)
 
 ### Intermediate:
-* No brakes and using front risers/ zones of minimal and maximum traction ([Control Técnico videos 1-3](https://youtu.be/xDu7a-3zGxc)) - :+1: really helps to maximize learning and fun in light winds
+* Forward inflations with a quick glance _straight up_ (not sideways) to check your wing ([📺 Example Video](https://youtu.be/i43-71Ya7nQ), Ref: Art of Paragliding pg. 73)
+* No brakes and using front risers/ zones of minimal and maximum traction ([📺 Control Técnico videos 1-3](https://youtu.be/xDu7a-3zGxc)) - :+1: really helps to maximize learning and fun in light winds
 * As in one hand and brake lines in the other
 * Using rear risers to steer instead of brakes (:question: is this better in light wind than brakes? )
 * Hybrid inflations (AKA running reverse launch)
@@ -81,7 +82,7 @@ Ideas for 12-16 mph (19-26 kph) wind, or when controlling the wing becomes diffi
 * Rosette launch (inflating a mostly bunched up wing, to reduce the area as it goes through the power zone)
 * Single riser launch (from various angles)
 * assisted strong wind launches
-* Freeing yourself from the harness (see [flying islands video](https://youtu.be/enhAX6-pIf4))
+* Freeing yourself from the harness (see [📺 flying islands video](https://youtu.be/enhAX6-pIf4))
 * Also a good time to practice the Very Strong Wind Techniques (below)
 
 # Very Strong Wind Techniques
@@ -94,7 +95,7 @@ Ideas for wind over 16 mph (26 kph), or when it's difficult to bring the wing up
 * Pinning the wing into a nice wall with As and rear risers
 * "Killing" the wing by taking wraps
 * "Killing" the wing by using the rear risers
-* Transitioning between wraps, rear risers, and risers plus brake lines while maintaining a neat pin (see [flybubble video at 7:30](https://youtu.be/v4dZn9melQQ))
+* Transitioning between wraps, rear risers, and risers plus brake lines while maintaining a neat pin (see [📺 flybubble video at 7:30](https://youtu.be/v4dZn9melQQ))
 
 ### Advanced
 
