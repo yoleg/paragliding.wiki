@@ -19,7 +19,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 
 ### Intermediate:
 * Crow hops! Try to get airborne without a slope.
-* Forward inflations with a quick glance _straight up_ (not sideways) to check your wing ([📺 Example Video](https://youtu.be/i43-71Ya7nQ), Ref: Art of Paragliding pg. 73)
+* Forward inflations with a quick glance _straight up_ (not sideways) to check your wing ([📺 a few good examples in this video](https://youtu.be/i43-71Ya7nQ), Ref: Art of Paragliding pg. 73)
 * No brakes and using front risers/ zones of minimal and maximum traction ([📺 Control Técnico videos 1-3](https://youtu.be/xDu7a-3zGxc)) - :+1: really helps to maximize learning and fun in light winds
 * As in one hand and brake lines in the other
 * Using rear risers to steer instead of brakes (:question: is this better in light wind than brakes? )
