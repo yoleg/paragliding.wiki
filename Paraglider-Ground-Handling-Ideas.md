@@ -18,7 +18,6 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Flip half the wing over and back again (wait for a gust if needed)
 
 ### Intermediate:
-* Crow hops! Try to get airborne without a slope.
 * Forward inflations with a quick glance _straight up_ (not sideways) to check your wing ([📺 a few good examples in this video](https://youtu.be/i43-71Ya7nQ), Ref: Art of Paragliding pg. 73)
 * No brakes and using front risers/ zones of minimal and maximum traction ([📺 Control Técnico videos 1-3](https://youtu.be/xDu7a-3zGxc)) - :+1: really helps to maximize learning and fun in light winds
 * As in one hand and brake lines in the other
@@ -28,6 +27,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Wing upside down (AKA backfly, careful not to smack leading edge)
 
 ### Advanced
+* Crow hops! Try to get airborne with neither slope nor wind
 * forward inflations with twigs, upper cascade tension knots, cravats, and line-overs (learning to feel them and recognize them from a quick glance up)
 * no-run reverse launch - using A lines 10cm above end of risers and/ or carefully modulating pressure
 in each riser - [📺 Wingmaster](http://wingmaster.io) - episode 5 "Nil wind takeoff" (paid content)
@@ -54,6 +54,7 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Moving on a marked course without dropping the wing
 
 ### Intermediate:
+* Crow hops! Try to get airborne without a slope
 * Moving and keeping the wing in various positions of the "wind window", such as low in front or off to one side
 * See if you can do any light or strong wind techniques in moderate wind
 * Moving up and down slopes and around obstacles without dropping the wing
