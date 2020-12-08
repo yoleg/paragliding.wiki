@@ -120,10 +120,15 @@ Ideas for wind over 14mph (22kph), or whenever it's difficult to bring the wing 
 ### Beginners: _avoid these conditions!_
 
 ### Intermediate:
-* Pinning the wing into a nice wall with As and rear risers
+* "Pinning" the wing into a nice low wall with As and rear risers (where the leading edge stays straight and doesn't bounce and the trailing edge stays flat)
 * "Killing" the wing by taking wraps
 * "Killing" the wing by using the rear risers
 * Transitioning between wraps, rear risers, and risers plus brake lines while maintaining a neat pin (see [📺 flybubble video at 7:30](https://youtu.be/v4dZn9melQQ))
+* Moving the wall left, right, forward, and backward on purpose without lifting the wing completely off the ground
+* While holding a low wall, experiment with various combinations of the following to help your brain subconsciously learn the controls over time:
+    - body position (and movement) relative to the center of the wing
+    - hip twisting (differential riser pressure) and leaning
+    - pulling one or more risers and/ or lines (above the risers)
 
 ### Advanced
 
