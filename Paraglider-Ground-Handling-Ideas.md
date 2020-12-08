@@ -82,6 +82,7 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
 
 ### Beginners:
 * Inflating with A's and rear risers (AKA "As and rears", "Mitsos")
+* Big ears
 * Practice the Intermediate Very Strong Wind Techniques (below) but in gentler wind
 
 ### Intermediate:
