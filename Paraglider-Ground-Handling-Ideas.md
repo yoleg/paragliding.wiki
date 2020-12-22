@@ -104,7 +104,7 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
 
 
 ### Advanced
-* Freeing yourself from the harness (see [📺 flying islands video](https://youtu.be/enhAX6-pIf4))
+* Freeing yourself from the harness (see [📺 flying islands video](https://youtu.be/lDEENEpMBBA))
 * Sled on grass in higher wind, even with grippy shoes, by sitting in the harness to take weight off feet
 * Making upwind progress in these positions:
     - reverse pulling down on the A's near where the speed system would
