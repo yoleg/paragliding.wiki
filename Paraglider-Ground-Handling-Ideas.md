@@ -72,6 +72,7 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Higher crow hops (bury the brakes?)
 * Kite with your feet
 * Kite up steep slopes, walls, or soft objects (⚠️ dangerous, use soft objects/ laminar wind)
+* Backfly takeoff (📺 https://youtu.be/N7rGaCbylTY )
 
 Strong Wind Techniques
 =================================
