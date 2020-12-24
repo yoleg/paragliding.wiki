@@ -135,6 +135,7 @@ Ideas for wind over 14mph (22kph), or whenever it's difficult to bring the wing 
 
 * Bringing up the wing without getting dragged (consider using a quick-release system for safety)
 * "Killing" the wing with one A and one rear riser
+* kiting/ flying in reverse position with brakes and rear risers (Mike Kung method)
 
 Adding challenge
 ================
