@@ -31,7 +31,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * forward inflations with twigs, upper cascade tension knots, cravats, and line-overs (learning to feel them and recognize them from a quick glance up)
 * no-run reverse launch - using A lines 10cm above end of risers and/ or carefully modulating pressure
 in each riser - [📺 Wingmaster](http://wingmaster.io) - episode 5 "Nil wind takeoff" (paid content)
-* Downwind forward inflations (1-3mph behind you) (:warning: no evidence yet of anyone doing this successfully on flat ground)
+* Downwind forward inflations (1-3mph behind you)
 
 ### Applies to all of the above:
 * Explore using your hips, body position, and walking/ running to help keep the wing up as long as possible
