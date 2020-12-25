@@ -20,6 +20,8 @@ See also [[Paraglider Ground Handling Ideas]]
 * Buy a wind meter and start carrying it with you. Guess the wind speed and use your meter to check so you can start learning wind speeds by feel. 
     - 💡 Tip: Any anemometer will do, but ideally it would have a feature to record the average and maximum speed over one or more minutes, because that's more useful and consistent when reporting to other pilots. The [Weatherflow](https://shop.weatherflow.com/products/windmeter) ($50, requires phone) and [Kestrel 1000](https://www.amazon.com/dp/B001JEPJZC/) ($80-$100) instruments are great.
 
+* Try one of the many online paragliding or flight simulators
+
 * Buy an RC glider! Or better yet... an RC paraglider!
 
 * See also [[Paragliding Study]]
