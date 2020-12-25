@@ -1,7 +1,3 @@
-## Web/ Software
-
-* Try one of the many online paragliding simulators
-
 ## Videos
 
 * [Wingmaster](https://vod.wingmaster.io/) - paid "video textbook"
