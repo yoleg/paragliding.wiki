@@ -154,3 +154,4 @@ Adding challenge
 * Kite while eating an ice cream cone or texting on your phone
 * Kite with eyes closed
 * Kite on your back and on your belly, and move between them
+* Do all the exercises while clipped in tandem with a dog, person, or two people
