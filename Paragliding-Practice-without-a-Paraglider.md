@@ -8,6 +8,6 @@ Don't have gear yet? Is the day blown out? Try these exercises that don't requir
 
 * Buy some rolls of marking ribbons in different colors. Tie the ribbons in various locations around a kiting or flying site (choosing the color that stands out the best). How does their direction and fluttering change relative to terrain, conditions, and each other? Remember to remove the ribbons before you leave.
 
-* Grab a piece of rope and use Google or YouTube to learn the following knots (useful for trying on brake handles and speed bars):
+* Grab a piece of rope and use Google or YouTube to learn the following knots (useful for tying on brake handles and speed bars):
     - overhand follow-through
     - bowline
