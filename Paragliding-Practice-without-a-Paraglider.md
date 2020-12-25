@@ -1,5 +1,9 @@
 Don't have gear yet? Is the day blown out? Try these exercises that don't require a paraglider but will help you in your progression.
 
+Feel free to edit this list by logging in with your GitHub account.
+
+# No gear at all:
+
 * Buy a wind meter and start carrying it with you. Guess the wind speed and use your meter to check so you can start learning wind speeds by feel. 
     - 💡 Tip: Any anemometer will do, but ideally it would have a feature to record the average and maximum speed over one or more minutes, because that's more useful and consistent when reporting to other pilots. The [Weatherflow](https://shop.weatherflow.com/products/windmeter) ($50, requires phone) and [Kestrel 1000](https://www.amazon.com/dp/B001JEPJZC/) ($80-$100) instruments are great.
 
@@ -11,3 +15,30 @@ Don't have gear yet? Is the day blown out? Try these exercises that don't requir
 * Grab a piece of rope and use Google or YouTube to learn the following knots (useful for tying on brake handles and speed bars):
     - overhand follow-through
     - bowline
+
+# Wing only or blown out
+
+* Tangle and untangle your lines using this technique: https://youtu.be/eXCHLAQWVTU
+
+* Pack your wing into its original bag
+
+* Pack your wing into a concertina bag
+
+# Harness only or blown out
+
+💡 Tip: if you don't have a reserve yet, find a bedsheet that you can fold up into a package with the same weight and dimensions as the reserve you want. Borrow or sew a reserve "diaper bag" to put it in. With the handle attached, it should be a pretty accurate simulation.
+
+* Hang yourself up in your harness (e.g. on a doorway pull-up bar) using tie down straps. Wear a helmet in case it doesn't hold! Read your harness manual's section on adjustments and try various combinations to see how they affect things. 
+    - If you liked your adjustments before, mark them before changing them.
+    - Make sure you test leaning back, hanging out, and transitioning in between.
+    - A pull-up bar is not as realistic as a simulator or actually flying. The purpose is not to get you to a perfect adjustment but to familiarize yourself with your harness.
+
+* While hanging in your harness from a pull-up bar or simulator, practice reaching for your reserve handle, pulling, and throwing hard
+    - Best to do this with a bedsheet simulated reserve
+    - If you have the space and an assistant, have them shake you to simulate an emergency
+
+* Practice carefully removing and reinstalling your reserve by following the instructions in your manual. Get your instructor to check it before the next time you fly.
+
+# Reserve only or blown out:
+
+* (Experienced pilots only) learn to pack your own reserve
