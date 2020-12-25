@@ -6,6 +6,8 @@
 
 * [Master Acro](http://masteracro.justacro.com/) - paid acro course
 
+* [Oleg's Favorite Kiting Videos](https://www.youtube.com/watch?v=xDu7a-3zGxc&list=PLpbsRgEqDWRaPRqMTmhuEfiKh7f7P3uEO) - YouTube playlist
+
 ## Books
 
 Amazon has a poor selection and bloated prices for PG books. Try these other sources instead:
