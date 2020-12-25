@@ -4,6 +4,7 @@ The main focus is on **very light wind**, **strong wind**, and **unusual** techn
 
 Feel free to edit this yourself! Just log in with any GitHub account and click the Edit button (no special permissions needed).
 
+See also [[Paragliding Practice without a Paraglider]]
 
 Very Light Wind Techniques
 ==========================
