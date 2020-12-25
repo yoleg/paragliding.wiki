@@ -22,7 +22,6 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Forward inflations with a quick glance _straight up_ (not sideways) to check your wing ([📺 a few good examples in this video](https://youtu.be/i43-71Ya7nQ), Ref: Art of Paragliding pg. 73)
 * No brakes and using front risers/ zones of minimal and maximum traction ([📺 Control Técnico videos 1-3](https://youtu.be/xDu7a-3zGxc)) - :+1: really helps to maximize learning and fun in light winds
 * As in one hand and brake lines in the other
-* Using rear risers to steer instead of brakes (:question: is this better in light wind than brakes? )
 * Hybrid inflations (AKA running reverse launch)
 * Flip the entire wing over and back again (wait for a gust if needed)
 * Wing upside down (AKA backfly, careful not to smack leading edge)
@@ -61,6 +60,7 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * See if you can do any light or strong wind techniques in moderate wind
 * Moving up and down slopes and around obstacles without dropping the wing
 * Kiting and even inflating with both brakes in one hand
+* Using rear risers to steer instead of brakes (try it in different angles, positions, and wind speeds... when does it have any advantages over using brakes?)
 * Three axis inflation (from Kelly Farina's Mastering Paragliding)
 * Experiment with quick pumps/ jabs to add energy or speed things up (e.g. when using brakes in general, when using A's for regular and cobra launches)
 * Backfly (wing upside down) and experiment with various combinations of brakes, moving side to side, and twisting hips to see their effects
