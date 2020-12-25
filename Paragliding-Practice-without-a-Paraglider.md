@@ -29,6 +29,8 @@ Feel free to edit this list by logging in with your GitHub account.
 
 * Pack your wing and harness (or fake harness) into a quick pack bag and see how fast you can get the packing/ unpacking process down to - https://youtu.be/-XqUKGtKdk8
 
+* Hang your wing upside down and clean out the debris (if you don't know how to kite it upside down yet). This is also a good time to carefully inspect for damage or get familiar with how the fabric/ stitching/ lines look so you can notice changes later.
+
 # Harness only or blown out
 
 💡 Tip: if you don't have a reserve yet, find a bedsheet that you can fold up into a package with the same weight and dimensions as the reserve you want. Borrow or sew a reserve "diaper bag" to put it in. With the handle attached, it should be a pretty accurate simulation.
