@@ -1,3 +1,5 @@
+Feel free to update this list after logging in with a GitHub account.
+
 ## Videos
 
 * [Wingmaster](https://vod.wingmaster.io/) - paid "video textbook"
@@ -17,3 +19,7 @@ Amazon has a poor selection and bloated prices for PG books. Try these other sou
 * [XCMag](https://xcmag.com/shop/product-category/paragliding-books/?v=7516fd43adaa) has a great selection of books, e-books, magazines, and videos
 
 * [USHPA](https://ushpastore.com/collections/books-magazines) also sells books and they won't have to go through customs as with XCMag
+
+## Exercises
+
+* [HamStudy](https://hamstudy.org/) - Ham radio exercises
