@@ -2,6 +2,8 @@ Don't have gear yet? Only have some of your gear? Is the day blown out? Try thes
 
 Feel free to edit this list by logging in with your GitHub account.
 
+See also [[Paraglider Ground Handling Ideas]]
+
 # No gear at all
 
 * Grab a piece of rope and use Google or YouTube to learn the following knots (useful for tying on brake handles and speed bars):
