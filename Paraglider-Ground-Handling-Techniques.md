@@ -1,1 +1,0 @@
-Renamed to [Paraglider Ground Handling Ideas](https://github.com/yoleg/paragliding/wiki/Paraglider-Ground-Handling-Ideas)
