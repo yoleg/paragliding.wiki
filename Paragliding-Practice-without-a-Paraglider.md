@@ -4,7 +4,7 @@ Feel free to edit this list by logging in with your GitHub account.
 
 See also [[Paraglider Ground Handling Ideas]]
 
-# No gear at all
+# No PG gear at all
 
 * Grab a piece of rope and use Google or YouTube to learn the following knots (useful for tying on brake handles and speed bars):
     - overhand follow-through (seems the easiest to tie to a precise length) - https://youtu.be/tOwi2nEyCRg
@@ -20,6 +20,9 @@ See also [[Paraglider Ground Handling Ideas]]
 * Buy a wind meter and start carrying it with you. Guess the wind speed and use your meter to check so you can start learning wind speeds by feel. 
     - 💡 Tip: Any anemometer will do, but ideally it would have a feature to record the average and maximum speed over one or more minutes, because that's more useful and consistent when reporting to other pilots. The [Weatherflow](https://shop.weatherflow.com/products/windmeter) ($50, requires phone) and [Kestrel 1000](https://www.amazon.com/dp/B001JEPJZC/) ($80-$100) instruments are great.
 
+* Buy an RC glider! Or better yet... an RC paraglider!
+
+* See also Media section below.
 
 # Wing only or blown out
 
@@ -51,3 +54,25 @@ See also [[Paraglider Ground Handling Ideas]]
 # Reserve only or blown out
 
 * (Experienced pilots only) learn to pack your own reserve
+
+# Media 
+
+## Web/ Software
+
+* Try one of the many online paragliding simulators
+
+## Videos
+
+* [Wingmaster](https://vod.wingmaster.io/) - paid "video textbook"
+
+* [Jockey Sanderson Security in Flight II](https://www.youtube.com/watch?v=5IV9q0xmHW0&list=PLPiYWwy5ONWE_e4U4cMrXPtu1d9EDWDMX) - free SIV/ acro training videos
+
+* [Master Acro](http://masteracro.justacro.com/) - paid acro course
+
+## Books
+
+Amazon has a poor selection and bloated prices for PG books. Try these other sources instead:
+
+* [XCMag](https://xcmag.com/shop/product-category/paragliding-books/?v=7516fd43adaa) has a great selection of books, e-books, magazines, and videos
+
+* [USHPA](https://ushpastore.com/collections/books-magazines) also sells books and they won't have to go through customs as with XCMag
