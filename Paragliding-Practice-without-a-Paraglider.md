@@ -22,7 +22,7 @@ See also [[Paraglider Ground Handling Ideas]]
 
 * Buy an RC glider! Or better yet... an RC paraglider!
 
-* See also Media section below.
+* See also Couch Potatoes section below.
 
 # Wing only or blown out
 
@@ -55,7 +55,7 @@ See also [[Paraglider Ground Handling Ideas]]
 
 * (Experienced pilots only) learn to pack your own reserve
 
-# Media 
+# Couch Potatoes 😉  
 
 ## Web/ Software
 
