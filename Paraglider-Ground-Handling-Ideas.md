@@ -25,13 +25,13 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Hybrid inflations (AKA running reverse launch)
 * Flip the entire wing over and back again (wait for a gust if needed)
 * Wing upside down (AKA backfly, careful not to smack leading edge)
-
-### Advanced
 * Crow hops! Try to get airborne with neither slope nor wind
 * forward inflations with twigs, upper cascade tension knots, cravats, and line-overs (learning to feel them and recognize them from a quick glance up)
 * no-run no-wind reverse launch - using A lines 10cm above end of risers [📺 Wingmaster](http://wingmaster.io) - episode 5 "Nil wind takeoff" (paid content)
 * no-run no-wind reverse launch -  modulating pressure in A risers
 (pull, release, pull, release, ... 3x) - [📺 Wingmaster](http://wingmaster.io) - episode 5 "Nil wind takeoff" (paid content)
+
+### Advanced
 * Downwind inflations (e.g. 1-3mph behind you)
 
 ### Applies to all of the above:
