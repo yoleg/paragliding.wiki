@@ -4,6 +4,8 @@
 
 * [Jocky Sanderson Tutorials](https://www.youtube.com/c/JockySandersonparagliding/playlists) - free (donation-based) tutorials, including SIV, acro, XC
 
+* [Theo de Blic Tutorials](https://www.youtube.com/watch?v=cNQd-66o09s&list=PLvdxFY-XKFBUNIjpr7Bjgc1qKaDbSuGkf) - SIV/ acro
+
 * [Master Acro](http://masteracro.justacro.com/) - paid acro course
 
 * [Oleg's Favorite Kiting Videos](https://www.youtube.com/watch?v=xDu7a-3zGxc&list=PLpbsRgEqDWRaPRqMTmhuEfiKh7f7P3uEO) - YouTube playlist
