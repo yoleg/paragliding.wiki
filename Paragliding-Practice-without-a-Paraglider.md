@@ -23,9 +23,11 @@ Feel free to edit this list by logging in with your GitHub account.
 
 * Tangle and untangle your lines using this technique: https://youtu.be/eXCHLAQWVTU
 
-* Pack your wing into its original bag
+* Pack your wing into its original bag (practice and experiment with various methods till you can do it fast!) - https://youtu.be/tJyZpeJHp-0
 
-* Pack your wing into a concertina bag
+* Pack your wing into a concertina bag (practice and experiment with various methods till you can do it fast!) - e.g. https://youtu.be/n9EV7irJbdk
+
+* Pack your wing and harness (or fake harness) into a quick pack bag and see how fast you can get the packing/ unpacking process down to - https://youtu.be/-XqUKGtKdk8
 
 # Harness only or blown out
 
