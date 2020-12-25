@@ -2,7 +2,7 @@
 
 * [Wingmaster](https://vod.wingmaster.io/) - paid "video textbook"
 
-* [Jocky Sanderson Security in Flight II](https://www.youtube.com/watch?v=5IV9q0xmHW0&list=PLPiYWwy5ONWE_e4U4cMrXPtu1d9EDWDMX) - free SIV/ acro training videos
+* [Jocky Sanderson Security in Flight II](https://www.youtube.com/watch?v=5IV9q0xmHW0&list=PLPiYWwy5ONWE_e4U4cMrXPtu1d9EDWDMX) - SIV/ acro training videos
 
 * [Master Acro](http://masteracro.justacro.com/) - paid acro course
 
