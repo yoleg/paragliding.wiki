@@ -66,6 +66,7 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * "Kiting SIV" - do things to your wing and recover.
   - Example: right collapse recovery in forward position: weight shift to left, light brake on left, maybe walk right (reproduce pendulum), pump right
 * Position the wing as in a cobra and "fold it up" right onto your stuff sack
+* Get down from forward position and do push-ups (tip: brakes stay in hand, and you will need to get up periodically to prevent a stall)
 
 ### Advanced:
 * Ground heli/ 360 spin
@@ -101,6 +102,7 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
 * Cobra launch
 * Rosette launch (inflating a mostly bunched up wing, to reduce the area as it goes through the power zone)
 * Single riser launch (from various angles)
+* "Air Push-ups" in forward position, using the brakes to lower and raise yourself as you lean forward
 * Also a good time to practice the Very Strong Wind Techniques (below) in gentler wind
 
 
