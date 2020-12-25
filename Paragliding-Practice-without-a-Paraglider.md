@@ -5,8 +5,9 @@ Feel free to edit this list by logging in with your GitHub account.
 # No gear at all
 
 * Grab a piece of rope and use Google or YouTube to learn the following knots (useful for tying on brake handles and speed bars):
-    - overhand follow-through - https://youtu.be/tOwi2nEyCRg
-    - bowline
+    - overhand follow-through (seems easier easier than others to tie to a precise location) - https://youtu.be/tOwi2nEyCRg
+    - BGD brake handle knot (anyone know the name?) - https://youtu.be/6ZEO2mqmns4
+    - bowline (generally useful and reliable knot)
 
 * Buy a roll of marking ribbon and optionally some 3 to 6 foot light poles you can stick in the ground. Tie ribbons in various locations around a kiting or flying site. How does their direction and fluttering change relative to terrain, conditions, and each other? Remember to remove the ribbons before you leave.
    - Tip: buy several colors of ribbon so you can choose the one that stands out the best
