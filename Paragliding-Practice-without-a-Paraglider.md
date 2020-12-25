@@ -2,7 +2,7 @@ Don't have gear yet? Is the day blown out? Try these exercises that don't requir
 
 Feel free to edit this list by logging in with your GitHub account.
 
-# No gear at all:
+# No gear at all
 
 * Buy a wind meter and start carrying it with you. Guess the wind speed and use your meter to check so you can start learning wind speeds by feel. 
     - 💡 Tip: Any anemometer will do, but ideally it would have a feature to record the average and maximum speed over one or more minutes, because that's more useful and consistent when reporting to other pilots. The [Weatherflow](https://shop.weatherflow.com/products/windmeter) ($50, requires phone) and [Kestrel 1000](https://www.amazon.com/dp/B001JEPJZC/) ($80-$100) instruments are great.
@@ -39,6 +39,6 @@ Feel free to edit this list by logging in with your GitHub account.
 
 * Practice carefully removing and reinstalling your reserve by following the instructions in your manual. Get your instructor to check it before the next time you fly.
 
-# Reserve only or blown out:
+# Reserve only or blown out
 
 * (Experienced pilots only) learn to pack your own reserve
