@@ -120,7 +120,13 @@ Ideas for wind over 14mph (22kph), or whenever it's difficult to bring the wing 
 
 ⚠️ Progress slowly into these conditions, with lots of safety margins. Leave way more room downwind than you think you need, and if you start running out, bundle up and move back upwind.
 
-### Beginners: _avoid these conditions!_
+### Beginners: 
+
+☠️ _avoid even taking your paraglider out of the bag in these conditions!_
+
+* Buy a small 2-line kite (such as the [green Prism Designs Synapse Dual-line Parafoil Kite](https://www.amazon.com/dp/B00UTLRI0A/), around $40), practice ahead of time in better conditions, then use it to start "feeling out" the air in various spots of the sites you kite at. Can you start detecting any patterns based on terrain and overall conditions? (Tip: also great for checking new kiting / flying sites for turbulence!)
+* Buy a roll of marking ribbons. Tie the ribbons in various locations around the site. How does their direction and fluttering change relative to terrain, conditions, and each other?
+* Buy a wind meter. Guess the wind speed and use your meter to check so you can start learning wind speeds by feel. 💡 Tip: Any meter will do, but ideally it would have a feature to record the average and maximum speed over one or more minutes, because that's more useful and consistent when reporting to other pilots. The Weatherflow (requires phone), Kestrel (standalone), and Xplorer (standalone) instruments are great.
 
 ### Intermediate:
 * "Pinning" the wing into a nice low wall with As and rear risers (where the leading edge stays straight and doesn't bounce and the trailing edge stays flat)
