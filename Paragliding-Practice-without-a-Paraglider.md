@@ -1,4 +1,4 @@
-Don't have gear yet? Is the day blown out? Try these exercises that will help you in your progression.
+Don't have gear yet? Only have some of your gear? Is the day blown out? Try these exercises that will help you in your progression.
 
 Feel free to edit this list by logging in with your GitHub account.
 
