@@ -149,8 +149,8 @@ Adding challenge
 ================
 
 * Kite in turbulence
-* Kite around obstacles
+* Kite around obstacles or follow a course
 * Kite with twigs in lines
-* Kite while eating an ice cream cone
+* Kite while eating an ice cream cone or texting on your phone
 * Kite with eyes closed
 * Kite on your back and on your belly, and move between them
