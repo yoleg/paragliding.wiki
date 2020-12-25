@@ -124,9 +124,10 @@ Ideas for wind over 14mph (22kph), or whenever it's difficult to bring the wing 
 
 ☠️ _avoid even taking your paraglider out of the bag in these conditions!_
 
+Instead try these exercises that don't require a paraglider:
+* Buy a wind meter and start carrying it with you. Guess the wind speed and use your meter to check so you can start learning wind speeds by feel. 💡 Tip: Any meter will do, but ideally it would have a feature to record the average and maximum speed over one or more minutes, because that's more useful and consistent when reporting to other pilots. The Weatherflow ($40, requires phone) and Kestrel 1000 ($100) instruments are great.
 * Buy a small 2-line kite (such as the [green Prism Designs Synapse Dual-line Parafoil Kite](https://www.amazon.com/dp/B00UTLRI0A/), around $40), practice ahead of time in better conditions, then use it to start "feeling out" the air in various spots of the sites you kite/ fly at. Can you start detecting any patterns based on terrain and overall conditions? (Tip: also great for checking new kiting / flying sites for turbulence!)
 * Buy some rolls of marking ribbons in different colors. Tie the ribbons in various locations around a kiting or flying site (choosing the color that stands out the best). How does their direction and fluttering change relative to terrain, conditions, and each other? Remember to remove the ribbons before you leave.
-* Buy a wind meter and start carrying it with you. Guess the wind speed and use your meter to check so you can start learning wind speeds by feel. 💡 Tip: Any meter will do, but ideally it would have a feature to record the average and maximum speed over one or more minutes, because that's more useful and consistent when reporting to other pilots. The Weatherflow ($40, requires phone) and Kestrel 1000 ($100) instruments are great.
 
 ### Intermediate:
 * "Pinning" the wing into a nice low wall with As and rear risers (where the leading edge stays straight and doesn't bounce and the trailing edge stays flat)
