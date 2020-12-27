@@ -173,4 +173,4 @@ Adding challenge
 * Kite while eating an ice cream cone or texting on your phone
 * Kite with eyes closed
 * Kite on your back, butt, and belly, and move between them
-* Do all the exercises while clipped in tandem gear with a dog, person, or two people
+* Do all the exercises while clipped in tandem gear with a dog or another pilot (or two!)
