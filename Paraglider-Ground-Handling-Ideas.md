@@ -121,15 +121,14 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
 * Rosette launch (inflating a mostly bunched up wing, to reduce the area as it goes through the power zone)
 * Single riser launch (from various angles)
 * "Air Push-ups" in forward position, using the brakes to lower and raise yourself as you lean forward
+* "Killing" the wing with one A and one rear riser
 * Also a good time to practice the Very Strong Wind Techniques (below) in gentler wind
-
 
 ### Advanced
 * Sled on grass in higher wind, even with grippy shoes, by sitting in the harness to take weight off feet
 * Making upwind progress in these positions:
     - reverse pulling down on the A's near where the speed system would
     - forward pulling down on the A's near where the speed system would
-* "Killing" the wing with one A and one rear riser
 * Unclip carabiner depower (see [📺 flying islands video](https://youtu.be/lDEENEpMBBA)) - tandems or solos without speed system
 * kiting/ flying in reverse position with brakes and rear risers (Mike Kung method)
 
