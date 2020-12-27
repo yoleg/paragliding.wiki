@@ -162,6 +162,7 @@ Instead try these [exercises that don't require a paraglider](https://github.com
 * kiting/ flying in reverse position with brakes and rear risers (Mike Kung method)
 
 ### Mini wings
+* See also "strong wind" section above
 * depower by touching a wingtip to the ground and gently rolling onto its leading edge (cred: [M1 course at Paraglider Training](https://paraglidertraining.org/lessons/chapter-2-ground-handling-and-glider-control/))
 
 Adding challenge
