@@ -30,7 +30,7 @@ Yes, it's possible!
 ### Advanced
 
 * Get it up over your head without moving your feet from the starting position (anyone done this yet?)
-* Run, run, run, combined with higher wind techniques
+* Run, run, run, combined with moderate wind techniques
 
 Very Light Wind Techniques
 ==========================
