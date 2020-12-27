@@ -1,9 +1,9 @@
 Feel free to update this list after logging in with a GitHub account.
 
 
-## Online Courses
+## Online
 
-[paraglidertraining.org](https://paraglidertraining.org/) - official course used by Penguin Paragliding (Penguin students do this first)
+* [paraglidertraining.org](https://paraglidertraining.org/) - official course used by Penguin Paragliding (Penguin students do this first)
 
 ## Videos
 
