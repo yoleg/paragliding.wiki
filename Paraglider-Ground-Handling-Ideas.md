@@ -100,6 +100,8 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
 
 ⚠️ Progress slowly into these conditions, with lots of safety margins. Leave way more room downwind than you think you need, and if you start running out, bundle up and move back upwind.
 
+💡 If you get plucked, let it fly, then "flare" as you're coming down using either brakes or rear risers. 
+
 ### Beginners:
 * Inflating with A's and rear risers (AKA "As and rears", "Mitsos")
 * Big ears (walk forward with them)
@@ -114,7 +116,10 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
     - combining torpedo with bicep-pushing
 * See if you can do any light or moderate wind techniques in stronger wind
 * Assisted strong wind launches - [📺 Wingmaster](http://wingmaster.io) - Episode 11 Windy Conditions 28:00 (several methods)
-* Controlling the wing in reverse position using the rear risers to turn and brake the wing (if you get lifted, let the wing fly, then flare with the risers as you are coming down)
+* Controlling the wing in reverse position using the rear risers to turn and brake the wing
+   - 💡 Tip: you can also do this with the brake handles still in hand in the crossed-brakes method
+   - 💡 Tip: if you do this without brakes handles in hand, hold the rear risers at the brake line pulley to allow you to quickly switch to the brake lines above the pulleys when you want extra lift.
+    - 💡 Tip: If you get plucked, spread your hands wide to prevent rotating to forward while in the air
 * Rock launch (using a rock to hold wing for cobra launch - see BGD video)
 * Big ears launch (pull brakes in to get tailing edge fully extended, then keep the baby As pulled in as you pull up)
 * Cobra launch
