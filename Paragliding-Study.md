@@ -8,7 +8,7 @@ Feel free to update this list after logging in with a GitHub account.
 
 ## Videos
 
-* [Wingmaster](https://vod.wingmaster.io/) - paid "video textbook"
+* [Wingmaster](https://vod.wingmaster.io/) -  "video textbook" ($129 for full version)
 
 * [Jocky Sanderson Tutorials](https://www.youtube.com/c/JockySandersonparagliding/playlists) - free (donation-based) tutorials, including SIV, acro, XC
 
