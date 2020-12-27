@@ -52,7 +52,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Explore using your hips, body position, and walking/ running to help keep the wing up as long as possible
 
 ### Advanced
-* Downwind inflations (e.g. 1-3mph behind you)
+* Downwind inflations (e.g. 1-3mph behind you) - possible at least with a high performance glider (ref: 4:11 in this video https://youtu.be/CNOxmKywfBw)
 
 Light to Moderate Wind Techniques
 =================================
