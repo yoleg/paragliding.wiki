@@ -1,5 +1,10 @@
 Feel free to update this list after logging in with a GitHub account.
 
+
+## Online Courses
+
+Official course used by Penguin Paragliding (do this first) - [paraglidertraining.org](https://paraglidertraining.org/)
+
 ## Videos
 
 * [Wingmaster](https://vod.wingmaster.io/) - paid "video textbook"
