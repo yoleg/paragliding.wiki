@@ -1,4 +1,4 @@
-This is a public list of paraglider ground handling suggestions categorized by _conditions_ and _skill level_.
+This is a public list of paraglider kiting suggestions categorized by _conditions_ and _skill level_.
 
 The main focus is on **very light wind**, **strong wind**, and **unusual** techniques, which don't seem to be covered well by any other lists.
 
