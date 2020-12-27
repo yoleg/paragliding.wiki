@@ -48,13 +48,10 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Reverse inflation with As in one hand and brake lines in the other
 * Flip the entire wing over and back again (wait for a gust if needed)
 * Wing upside down (AKA backfly, careful not to smack leading edge)
+* Explore using your hips, body position, and walking/ running to help keep the wing up as long as possible
 
 ### Advanced
 * Downwind inflations (e.g. 1-3mph behind you)
-
-### Applies to all of the above:
-* Explore using your hips, body position, and walking/ running to help keep the wing up as long as possible
-
 
 Light to Moderate Wind Techniques
 =================================
