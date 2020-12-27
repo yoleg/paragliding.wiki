@@ -125,11 +125,13 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
 
 
 ### Advanced
-* Unclip carabiner depower (see [📺 flying islands video](https://youtu.be/lDEENEpMBBA))
 * Sled on grass in higher wind, even with grippy shoes, by sitting in the harness to take weight off feet
 * Making upwind progress in these positions:
     - reverse pulling down on the A's near where the speed system would
     - forward pulling down on the A's near where the speed system would
+* "Killing" the wing with one A and one rear riser
+* Unclip carabiner depower (see [📺 flying islands video](https://youtu.be/lDEENEpMBBA)) - tandems or solos without speed system
+* kiting/ flying in reverse position with brakes and rear risers (Mike Kung method)
 
 Very Strong Wind Techniques
 ===========================
@@ -157,12 +159,9 @@ Instead try these [exercises that don't require a paraglider](https://github.com
 
 ### Advanced
 
-* Bringing up the wing without getting dragged (consider using a quick-release system for safety)
-* "Killing" the wing with one A and one rear riser
-* kiting/ flying in reverse position with brakes and rear risers (Mike Kung method)
+* Try the "strong wind" techniques above (⚠️ consider using a mini wing and/ or a quick release system for safety)
 
 ### Mini wings
-* See also "strong wind" section above
 * depower by touching a wingtip to the ground and gently rolling onto its leading edge (cred: [M1 course at Paraglider Training](https://paraglidertraining.org/lessons/chapter-2-ground-handling-and-glider-control/))
 
 Adding challenge
