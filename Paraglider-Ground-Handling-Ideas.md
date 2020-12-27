@@ -126,10 +126,10 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
 
 ### Advanced
 * Sled on grass in higher wind, even with grippy shoes, by sitting in the harness to take weight off feet
-* Making upwind progress in these positions:
+* Making upwind progress in these positions (⚠️ fall potential due to mid-pluck front collapse):
     - reverse pulling down on the A's near where the speed system would
     - forward pulling down on the A's near where the speed system would
-* Unclip carabiner depower (see [📺 flying islands video](https://youtu.be/lDEENEpMBBA)) - tandems or solos without speed system
+* (tandems or solos without speed system) Unclip carabiner depower (see [📺 flying islands video](https://youtu.be/lDEENEpMBBA))
 * kiting/ flying in reverse position with brakes and rear risers (Mike Kung method)
 
 Very Strong Wind Techniques
