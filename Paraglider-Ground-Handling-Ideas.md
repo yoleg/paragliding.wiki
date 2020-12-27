@@ -161,6 +161,9 @@ Instead try these [exercises that don't require a paraglider](https://github.com
 * "Killing" the wing with one A and one rear riser
 * kiting/ flying in reverse position with brakes and rear risers (Mike Kung method)
 
+### Mini wings
+* depower by gently lowering onto its leading edge
+
 Adding challenge
 ================
 
