@@ -31,6 +31,7 @@ Yes, it's possible!
 
 * Get it up over your head without moving your feet from the starting position (anyone done this yet?)
 * Run, run, run, combined with moderate wind techniques
+* While running forward, let the wing fly mostly at trim while using tiny little brake jabs to "feel" the wing for collapses/ etc...
 
 Very Light Wind Techniques
 ==========================
@@ -49,7 +50,7 @@ Ideas for 2-6 mph (3-10 kph) wind, or when you'd have trouble keeping the wing u
 * Reverse inflation with As in one hand and brake lines in the other
 * Flip the entire wing over and back again (wait for a gust if needed)
 * Wing upside down (AKA backfly, careful not to smack leading edge)
-* Explore using your hips, body position, and walking/ running to help keep the wing up as long as possible
+* Explore using your hips, body position, walking/ running, and jabby vs consistent line pressures to help keep the wing up as long as possible
 
 ### Advanced
 * Downwind inflations (e.g. 1-3mph behind you) - possible at least with a high performance glider (ref: 4:11 in this video https://youtu.be/CNOxmKywfBw)
