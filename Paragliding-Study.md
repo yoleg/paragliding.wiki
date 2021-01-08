@@ -18,6 +18,8 @@ Feel free to update this list after logging in with a GitHub account.
 
 * [Oleg's Favorite Kiting Videos](https://www.youtube.com/watch?v=xDu7a-3zGxc&list=PLpbsRgEqDWRaPRqMTmhuEfiKh7f7P3uEO) - YouTube playlist
 
+* [Thermalling lecture by Mitch Riley](https://www.youtube.com/watch?app=desktop&v=-3J0ITVLrnw) - 2hr YouTube video
+
 ## Books
 
 Amazon has a poor selection and bloated prices for PG books. Try these other sources instead:
