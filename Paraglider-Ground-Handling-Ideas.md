@@ -8,7 +8,7 @@ See also [[Paragliding Practice without a Paraglider]]
 
 ⚠️ This list is inspirational, not instructional! It's just a collection of quick notes and references, so there is likely to be incorrect or misleading information here. 
 
-☠️ Remember: even ground handling can be dangerous or deadly in certain circumstances. Make sure you're able to evaluate each technique for safety given your 🎓 training, ⏳ experience, 🪂 equipment, ⛰️ location, 🧠 mental state, 💪 physical state, and 💨 weather/ conditions. If you have any doubt about a technique, ask your instructor and/ or just skip it!
+☠️ Remember: even ground handling can be dangerous or deadly in certain circumstances. Make sure you're able to evaluate each technique for safety given your 🎓 training, ⏳ experience, 🪂 equipment, ⛰️ location, 🧠 mental state, 💪 physical state, and 💨 weather/ conditions. If you have any doubt about a technique, ask a qualified instructor and/ or just skip it! 
 
 No Wind Techniques
 ==========================
