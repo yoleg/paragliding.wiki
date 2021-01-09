@@ -6,7 +6,7 @@ Feel free to edit this yourself! Just log in with any GitHub account and click t
 
 See also [[Paragliding Practice without a Paraglider]]
 
-⚠️⚠️⚠️ This list is inspirational, not instructional! It's just a collection of quick notes and references, so there is likely to be incorrect or misleading information here. Remember: even ground handling can be dangerous or deadly in certain circumstances, so make sure you're able to evaluate each technique for safety given your training, experience, equipment, location, and conditions. If you have any doubt about a technique, ask your instructor and/ or just skip it! ⚠️⚠️⚠️
+⚠️⚠️⚠️ This list is inspirational, not instructional! It's just a collection of quick notes and references, so there is likely to be incorrect or misleading information here. Remember: even ground handling can be dangerous or deadly in certain circumstances, so make sure you're able to evaluate each technique for safety given your training, experience, equipment, location, mental/ physical state, and weather/ conditions. If you have any doubt about a technique, ask your instructor and/ or just skip it! ⚠️⚠️⚠️
 
 No Wind Techniques
 ==========================
