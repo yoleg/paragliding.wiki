@@ -6,7 +6,9 @@ Feel free to edit this yourself! Just log in with any GitHub account and click t
 
 See also [[Paragliding Practice without a Paraglider]]
 
-⚠️⚠️⚠️ This list is inspirational, not instructional! Only attempt any of these techniques if you have the training, experience, equipment, and environment to do it safely and if you are able to figure out any missing or incorrect information here.  If in doubt about a technique, check with your instructor and/ or leave it for another day. ⚠️⚠️⚠️
+⚠️⚠️⚠️ This list is inspirational, not instructional! Only attempt a technique if you have the training, experience, equipment, location, and conditions to do it safely and if you would be able to figure out any missing or incorrect information related to it. Remember: even ground handing can be deadly in certain circumstances. If in doubt about a technique, check with a qualified instructor and/ or leave it for another day. ⚠️⚠️⚠️
+
+Reminder: ⛑️!
 
 No Wind Techniques
 ==========================
@@ -178,6 +180,8 @@ Adding challenge
 ================
 
 * Kite in turbulence and rotor
+* Kite on different grades of slope with various wind directions relative to the slope
+* Kite different sizes and styles of wings and harnesses
 * Kite around obstacles or following a marked course
 * Kite with twigs in lines
 * Kite while eating an ice cream cone or texting on your phone
