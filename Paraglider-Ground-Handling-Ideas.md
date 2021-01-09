@@ -6,6 +6,8 @@ Feel free to edit this yourself! Just log in with any GitHub account and click t
 
 See also [[Paragliding Practice without a Paraglider]]
 
+⚠️⚠️⚠️ This list is inspirational, not instructional! Only attempt any of these techniques if you have the training, experience, equipment, and environment to do it safely and if you are able to figure out any missing or incorrect information here.  If in doubt about a technique, check with your instructor and/ or leave it for another day. ⚠️⚠️⚠️
+
 No Wind Techniques
 ==========================
 
@@ -91,6 +93,9 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Ground heli/ 360 spin
 * Higher crow hops (bury the brakes?)
 * Kite with your feet
+* Try removing random lines and see how the behavior changes - [📺 Bandarra episode](https://youtu.be/QxSEhizazo4) (⚠️ could be very dangerous if you get plucked or if you put the lines back on wrong)
+* If you have a 3-strap leg harness, unbuckle the carabiner strap to see the effect 
+on your torpedo position and other maneuvers (⚠️ could be very dangerous if you get plucked like this)
 * Kite up steep slopes, walls, or objects (⚠️ dangerous, use soft objects/ laminar wind)
 * Backfly takeoff (📺 https://youtu.be/N7rGaCbylTY )
 
@@ -178,4 +183,5 @@ Adding challenge
 * Kite while eating an ice cream cone or texting on your phone
 * Kite with eyes closed
 * Kite on your back, butt, and belly, and move between them
+* Tie your speed line to your harness so that the speed system is fully activated
 * Do all the exercises while clipped in tandem gear with a dog or another pilot (or two!)
