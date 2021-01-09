@@ -1,12 +1,12 @@
 This is a public list of kiting suggestions categorized by _conditions_ and _skill level_.
 
-The main focus is on **very light wind**, **strong wind**, and **unusual** techniques, which don't seem to be covered well by any other lists.
+The main focus is on **very light wind**, **strong wind**, and **unusual** techniques, which don't seem to be covered well by any other lists, but any and every possible technique is desired!
 
 Feel free to edit this yourself! Just log in with any GitHub account and click the Edit button (no special permissions needed).
 
 See also [[Paragliding Practice without a Paraglider]]
 
-⚠️⚠️⚠️ This list is inspirational, not instructional! It's just a collection of quick notes and references, so there is likely to be incorrect or misleading information here. ⚡ Remember: even ground handling can be dangerous or deadly in certain circumstances, so make sure you're able to evaluate each technique for safety given your 🎓 training, ⏳ experience, 🪂 equipment, ⛰️ location, 🧠 mental state, 💪 physical state, and 💨 weather/ conditions. (Seriously, a few of these techniques are only for daredevils 😬.) If you have any doubt about a technique, ask your instructor and/ or just skip it! ⚠️⚠️⚠️
+⚠️⚠️⚠️ This list is inspirational, not instructional! It's just a collection of quick notes and references, so there is likely to be incorrect or misleading information here. ⚡ Remember: even ground handling can be dangerous or deadly in certain circumstances, so make sure you're able to evaluate each technique for safety given your 🎓 training, ⏳ experience, 🪂 equipment, ⛰️ location, 🧠 mental state, 💪 physical state, and 💨 weather/ conditions. If you have any doubt about a technique, ask your instructor and/ or just skip it! (Seriously, a few of these are just crazy dangerous! 😬) ⚠️⚠️⚠️
 
 No Wind Techniques
 ==========================
