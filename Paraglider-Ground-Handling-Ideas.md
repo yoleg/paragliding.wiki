@@ -176,6 +176,11 @@ Instead try these [exercises that don't require a paraglider](https://github.com
 ### Mini wings
 * depower by touching a wingtip to the ground and gently rolling onto its leading edge (cred: [M1 course at Paraglider Training](https://paraglidertraining.org/lessons/chapter-2-ground-handling-and-glider-control/))
 
+Strange
+=======
+
+* [Kite while sledding on a penguin in the snow](https://youtu.be/0nNnHflIcmg)
+
 Adding challenge
 ================
 
