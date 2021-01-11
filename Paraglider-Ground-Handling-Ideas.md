@@ -96,8 +96,6 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Higher crow hops (bury the brakes?)
 * Kite with your feet
 * Try removing random lines and see how the behavior changes - [📺 Bandarra episode](https://youtu.be/QxSEhizazo4) (⚠️ could be very dangerous if you get plucked or if you put the lines back on wrong)
-* If you have a 3-strap leg harness, unbuckle the carabiner strap to see the effect 
-on your torpedo position and other maneuvers (⚠️ could be very dangerous if you get plucked like this)
 * Kite up steep slopes, walls, or objects (⚠️ dangerous, use soft objects/ laminar wind)
 * Backfly takeoff (📺 https://youtu.be/N7rGaCbylTY )
 
