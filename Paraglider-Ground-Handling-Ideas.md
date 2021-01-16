@@ -91,10 +91,12 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Position the wing as in a cobra and "fold it up" right onto your stuff sack
 * Get down from forward position and do push-ups (tip: brakes stay in hand, and you will need to get up periodically to prevent a stall)
 * Backfly takeoff (📺 https://youtu.be/N7rGaCbylTY )
+* Kiting: explore brake handles fully out vs. crossed to inside of riser vs. next to riser (e.g. while kiting on back to see how it affects wing)
 
 ### Advanced:
 * Ground heli/ 360 spin
 * Kite with your feet
+* Kite with free brakes (⚠️ affects glider safety/ certification)
 * Higher crow hops (⚠️ bury the brakes?)
 * Roll pendulum (like pitch pendulum, but with added roll, ⚠️ lift off ground by swinging the glider)
 * Try removing random lines and see how the behavior changes - [📺 Bandarra episode](https://youtu.be/QxSEhizazo4) (⚠️ could be very dangerous if you get plucked or if you put the lines back on wrong)
