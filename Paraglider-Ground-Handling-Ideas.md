@@ -90,14 +90,16 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
   - Example: right collapse recovery in forward position: weight shift to left, light brake on left, maybe walk right (reproduce pendulum), pump right
 * Position the wing as in a cobra and "fold it up" right onto your stuff sack
 * Get down from forward position and do push-ups (tip: brakes stay in hand, and you will need to get up periodically to prevent a stall)
+* Backfly takeoff (📺 https://youtu.be/N7rGaCbylTY )
 
 ### Advanced:
 * Ground heli/ 360 spin
-* Higher crow hops (bury the brakes?)
 * Kite with your feet
+* Higher crow hops (⚠️ bury the brakes?)
+* Roll pendulum (like pitch pendulum, but with added roll, ⚠️ lift off ground by swinging the glider)
 * Try removing random lines and see how the behavior changes - [📺 Bandarra episode](https://youtu.be/QxSEhizazo4) (⚠️ could be very dangerous if you get plucked or if you put the lines back on wrong)
 * Kite up steep slopes, walls, or objects (⚠️ dangerous, use soft objects/ laminar wind)
-* Backfly takeoff (📺 https://youtu.be/N7rGaCbylTY )
+
 
 Strong Wind Techniques
 =================================
