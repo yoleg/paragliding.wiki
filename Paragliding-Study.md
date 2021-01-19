@@ -24,6 +24,14 @@ Feel free to update this list after logging in with a GitHub account.
 
 Amazon has a poor selection and bloated prices for PG books. Try these other sources instead:
 
-* [XCMag](https://xcmag.com/shop/product-category/paragliding-books/?v=7516fd43adaa) has a great selection of books, e-books, magazines, and videos
+* [XCMag](https://xcmag.com/shop/product-category/paragliding-books/?v=7516fd43adaa) - seems to have best selection, slowest shipping (international)
 
-* [USHPA](https://ushpastore.com/collections/books-magazines) also sells books and they won't have to go through customs as with XCMag
+* eBay (e.g. from seller TrikeBuggy) - seems to have fastest shipping, sometimes a bit pricier than the others
+
+* [USHPA](https://ushpastore.com/collections/books-magazines) - seems to have moderate selection, moderately fast shipping, often cheapest prices
+
+Recommended 1st book: Paragliding: The Beginners Guide (totally up-to-date)
+
+Recommended 2nd book: Art of Paragliding (just a tad out-of-date but has *major* cred)
+
+Recommended 3rd book: browse XCMag store and pick whatever suits your fancy... you'll know by then!
