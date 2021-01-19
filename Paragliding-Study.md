@@ -30,7 +30,7 @@ Try these other sources instead:
 
 * [XCMag](https://xcmag.com/shop/product-category/paragliding-books/?v=7516fd43adaa) - seems to have **best selection** (good for browsing) but **super slow shipping** (international/ customs)
 
-* [eBay](https://www.ebay.com/b/Books/267/bn_1854946) (e.g. from seller TrikeBuggy) - seems to have **fastest shipping**, but you gotta know exactly which book / edition you want
+* [eBay](https://www.ebay.com/b/Books/267/bn_1854946) (e.g. from seller TrikeBuggy) - seems to have **fastest shipping**, but not good for browsing (know which title/ edition you want)
 
 * [USHPA](https://ushpastore.com/collections/books-magazines) - seems to have moderate selection, decent shipping, **often cheapest prices**
 
