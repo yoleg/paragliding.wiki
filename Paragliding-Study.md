@@ -32,10 +32,10 @@ Try these other sources instead:
 
 * [USHPA](https://ushpastore.com/collections/books-magazines) - seems to have moderate selection, decent shipping, **often cheapest prices**
 
-Recommended books:
+## Recommended books:
 
-* 1st book: Paragliding: The Beginners Guide (totally up-to-date)
+* 1st book: [Paragliding: The Beginners Guide](https://ushpastore.com/products/paragliding-the-beginners-guide?variant=36809954721944) (totally up-to-date)
 
-* 2nd book: Art of Paragliding (just a tad out-of-date but has *major* cred)
+* 2nd book: [Art of Paragliding](https://ushpastore.com/products/art-of-paragliding?variant=1170728593) (just a tad out-of-date but has *major* cred)
 
 * 3rd book: browse XCMag store and pick whatever suits your fancy... you'll know by then!
