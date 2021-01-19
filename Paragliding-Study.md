@@ -38,4 +38,4 @@ Try these other sources instead:
 
 * 2nd book: [Art of Paragliding](https://ushpastore.com/products/art-of-paragliding?variant=1170728593) (just a tad out-of-date but has *major* cred)
 
-* 3rd book: browse XCMag store and pick whatever suits your fancy... you'll know by then!
+* 3rd book: browse XCMag store for ideas and get whatever suits your fancy... you'll know by then!
