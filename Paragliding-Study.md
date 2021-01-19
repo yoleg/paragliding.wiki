@@ -34,6 +34,8 @@ Try these other sources instead:
 
 ## Recommended books:
 
+Per Rob/ Mike 2020:
+
 * 1st book: [Paragliding: The Beginners Guide](https://ushpastore.com/products/paragliding-the-beginners-guide?variant=36809954721944) (totally up-to-date)
 
 * 2nd book: [Art of Paragliding](https://ushpastore.com/products/art-of-paragliding?variant=1170728593) (just a tad out-of-date but has *major* cred)
