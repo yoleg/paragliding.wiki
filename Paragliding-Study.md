@@ -6,7 +6,7 @@ Feel free to update this list after logging in with a GitHub account.
 * [paraglidertraining.org](https://paraglidertraining.org/) - official course used by Penguin Paragliding
 * [HamStudy](https://hamstudy.org/) - radio license exam study exercises
 * [Tips for Paragliding Pilots](https://www.expandingknowledge.com/Jerome/PG/Skill/All/J_Tips/English.htm) - lots of good stuff here!
-* [Pocket Aviation](http://www.paragliding.org/book/en/1-1.htm) - a free online paragliding book (2012)
+* [Pocket Aviation](http://www.paragliding.org/book/en/1-1.htm) - a free online paragliding book (1997-2012)
 
 ## Videos
 
