@@ -22,7 +22,9 @@ Feel free to update this list after logging in with a GitHub account.
 
 ## Books
 
-Amazon has a poor selection and bloated prices for PG books. Try these other sources instead:
+Amazon has a poor selection and bloated prices for PG books (as of 2019/ 2020). 
+
+Try these other sources instead:
 
 * [XCMag](https://xcmag.com/shop/product-category/paragliding-books/?v=7516fd43adaa) - seems to have **best selection** (good for browsing) but **super slow shipping** (international/ customs)
 
