@@ -30,8 +30,10 @@ Amazon has a poor selection and bloated prices for PG books. Try these other sou
 
 * [USHPA](https://ushpastore.com/collections/books-magazines) - seems to have moderate selection, moderately fast shipping, often cheapest prices
 
-Recommended 1st book: Paragliding: The Beginners Guide (totally up-to-date)
+Recommended books:
 
-Recommended 2nd book: Art of Paragliding (just a tad out-of-date but has *major* cred)
+* 1st book: Paragliding: The Beginners Guide (totally up-to-date)
 
-Recommended 3rd book: browse XCMag store and pick whatever suits your fancy... you'll know by then!
+* 2nd book: Art of Paragliding (just a tad out-of-date but has *major* cred)
+
+* 3rd book: browse XCMag store and pick whatever suits your fancy... you'll know by then!
