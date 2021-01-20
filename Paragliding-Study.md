@@ -44,3 +44,4 @@ Try these other sources instead:
    - 50 Ways to Fly Better
    - Mastering Paragliding
    - Understanding the Sky
+   - Performance Paragliding
