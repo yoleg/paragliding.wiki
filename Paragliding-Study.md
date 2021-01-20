@@ -34,7 +34,9 @@ Try these other sources instead:
 
 * [USHPA](https://ushpastore.com/collections/books-magazines) - seems to have moderate selection, decent shipping, **often cheapest prices**
 
-**Recommended books** (per Rob/ Mike 2019/2020):
+**Recommended books**:
+
+Note: beginner books are good even if you're not a beginner, as they cover things more in depth than you may have learned.
 
 * 1st book (Mike rec. 2020): [Paragliding: The Beginners Guide](https://ushpastore.com/products/paragliding-the-beginners-guide?variant=36809954721944) (2020, so totally up-to-date)
 
