@@ -40,4 +40,7 @@ Try these other sources instead:
 
 * 2nd book (Rob rec. 2019): [Art of Paragliding](https://ushpastore.com/products/art-of-paragliding?variant=1170728593) (2001, so a tad out-of-date but has *major* cred and lots more in-depth info)
 
-* 3rd book: browse XCMag store for ideas and get whatever suits your fancy... you'll know by then!
+* 3rd book: browse XCMag store for ideas and get whatever suits your fancy... you'll know by then! But if you don't, here are some highly recommended "intermediate" books:
+   - 50 Ways to Fly Better
+   - Mastering Paragliding
+   - Understanding the Sky
