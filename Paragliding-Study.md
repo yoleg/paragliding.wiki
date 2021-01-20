@@ -36,8 +36,8 @@ Try these other sources instead:
 
 **Recommended books** (per Rob/ Mike 2019/2020):
 
-* 1st book: [Paragliding: The Beginners Guide](https://ushpastore.com/products/paragliding-the-beginners-guide?variant=36809954721944) (2020, so totally up-to-date)
+* 1st book (Mike rec. 2020): [Paragliding: The Beginners Guide](https://ushpastore.com/products/paragliding-the-beginners-guide?variant=36809954721944) (2020, so totally up-to-date)
 
-* 2nd book: [Art of Paragliding](https://ushpastore.com/products/art-of-paragliding?variant=1170728593) (2001, so a tad out-of-date but has *major* cred)
+* 2nd book (Rob rec. 2019): [Art of Paragliding](https://ushpastore.com/products/art-of-paragliding?variant=1170728593) (2001, so a tad out-of-date but has *major* cred and lots more in-depth info)
 
 * 3rd book: browse XCMag store for ideas and get whatever suits your fancy... you'll know by then!
