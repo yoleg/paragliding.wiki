@@ -81,17 +81,20 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Moving and keeping the wing in various positions of the "wind window", such as low in front or off to one side
 * See if you can do any light or strong wind techniques in moderate wind
 * Moving up and down slopes and around obstacles without dropping the wing
-* Kiting and even inflating with both brakes in one hand
+* Kiting and even inflating with both brakes in one hand (or one hand behind your back)
 * Using rear risers to steer instead of brakes (try it in different angles, positions, and wind speeds... when does it have any advantages over using brakes?)
 * Three axis inflation (from Kelly Farina's Mastering Paragliding)
 * Experiment with quick pumps/ jabs to add energy or speed things up (e.g. when using brakes in general, when using A's for regular and cobra launches)
 * Backfly (wing upside down) and experiment with various combinations of brakes, moving side to side, and twisting hips to see their effects
-* "Kiting SIV" - do things to your wing and recover.
+* "Kiting SIV" - do things to your wing and recover (stalls, spins, collapses...)
   - Example: right collapse recovery in forward position: weight shift to left, light brake on left, maybe walk right (reproduce pendulum), pump right
 * Position the wing as in a cobra and "fold it up" right onto your stuff sack
 * Get down from forward position and do push-ups (tip: brakes stay in hand, and you will need to get up periodically to prevent a stall)
 * Backfly takeoff (📺 https://youtu.be/N7rGaCbylTY )
 * Kiting: explore brake handles fully out vs. crossed to inside of riser vs. next to riser (e.g. while kiting on back to see how it affects wing)
+* Kite in parachutal (air leaves inside of wing) 
+* Kite no hands 60 sec
+* Kite down hill without leaving the ground (big ears, perfect brake pressure, cobra)
 
 ### Advanced:
 * Ground heli/ 360 spin
@@ -101,7 +104,9 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Roll pendulum (like pitch pendulum, but with added roll, ⚠️ lift off ground by swinging the glider)
 * Try removing random lines and see how the behavior changes - [📺 Bandarra episode](https://youtu.be/QxSEhizazo4) (⚠️ could be very dangerous if you get plucked or if you put the lines back on wrong)
 * Kite up steep slopes, walls, or objects (⚠️ dangerous, use soft objects/ laminar wind)
-
+* Kite with a full twist
+* Kite in parachutal, combined with other techniques (kite uphill, brakes in one hand, ...)
+* Launch glider from nose down
 
 Strong Wind Techniques
 =================================
@@ -137,6 +142,7 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
 * Single riser launch (from various angles)
 * "Air Push-ups" in forward position, using the brakes to lower and raise yourself as you lean forward
 * "Killing" the wing with one A and one rear riser
+* 180 spins (without getting dragged in higher wind)
 * Also a good time to practice the Very Strong Wind Techniques (below) in gentler wind
 
 ### Advanced
@@ -146,6 +152,7 @@ Ideas for 10-16 mph (16-26 kph) wind, or whenever controlling the wing becomes m
     - forward pulling down on the A's near where the speed system would
 * (tandems or solos without speed system) Unclip carabiner depower (see [📺 flying islands video](https://youtu.be/lDEENEpMBBA))
 * kiting/ flying in reverse position with brakes and rear risers (Mike Kung method)
+* kite on slope without getting plucked
 
 Very Strong Wind Techniques
 ===========================
