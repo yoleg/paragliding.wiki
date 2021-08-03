@@ -107,6 +107,8 @@ Ideas for 6-12 mph (10-19 kph) wind, or when kiting is easiest:
 * Kite with a full twist
 * Kite in parachutal, combined with other techniques (kite uphill, brakes in one hand, ...)
 * Launch glider from nose down
+* Using the shoot from stalls and spins to help with things like lifting you off of your butt, adjust heading, initiate uphill kiting
+
 
 Strong Wind Techniques
 =================================
