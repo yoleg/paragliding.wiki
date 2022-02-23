@@ -1,4 +1,4 @@
-* Playlist: [DHV](https://www.youtube.com/playlist?list=PLqnmbqFjp5-TBTj_OWPT1whfwqvooRPkw)
+* Playlist: [DHV Skyperformance Tutorials](https://www.youtube.com/playlist?list=PLqnmbqFjp5-TBTj_OWPT1whfwqvooRPkw)
    - beginner - intermediate
    - English subtitles (worth it!)
 * Playlist: [Supair Control Tecnico](https://www.youtube.com/watch?v=Gzod73OtYj8&list=PLxrzm0K0tnYNoUaJDQnNLnBZdJCZfVLhO&index=10)
